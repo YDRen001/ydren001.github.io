@@ -209,6 +209,24 @@ a:hover {
   background: #d0f5f2;
 }
 
+.scholar-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 0.85rem;
+  margin-top: 0.85rem;
+  color: #e2f0f6;
+  font-size: 0.875rem;
+}
+
+.scholar-metrics strong {
+  color: #fff;
+  font-variant-numeric: tabular-nums;
+}
+
+.scholar-metrics__date {
+  color: #bbcfdc;
+}
+
 .intro__portrait {
   width: clamp(8.25rem, 18vw, 13.25rem);
   padding: 0.35rem;

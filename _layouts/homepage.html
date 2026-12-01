@@ -42,6 +42,11 @@
             <a href="{{ author.googlescholar | escape }}">Google Scholar</a>
             <a href="https://www.linkedin.com/in/{{ author.linkedin | escape }}">LinkedIn</a>
           </div>
+          <div class="scholar-metrics" role="group" aria-label="Google Scholar metrics">
+            <span><strong>{{ page.scholar_metrics.citations }}</strong> total citations</span>
+            <span>h-index <strong>{{ page.scholar_metrics.h_index }}</strong></span>
+            <span class="scholar-metrics__date">as of <time datetime="{{ page.scholar_metrics.as_of }}">{{ page.scholar_metrics.as_of }}</time></span>
+          </div>
         </div>
         <div class="intro__portrait">
           <img src="{{ author.avatar | prepend: '/images/' | relative_url }}" alt="Portrait of {{ author.name | escape }}" width="960" height="1250" fetchpriority="high">
