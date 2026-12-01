@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="{{ site.locale | slice: 0, 2 }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% include seo.html %}
+    <meta name="description" content="{{ page.excerpt | escape }}">
+    <meta name="theme-color" content="#f5f8fb">
+    <link rel="icon" type="image/jpeg" href="{{ site.author.avatar | prepend: '/images/' | relative_url }}">
+    <link rel="alternate" type="application/atom+xml" href="{{ site.atom_feed.path | default: '/feed.xml' | relative_url }}" title="{{ site.title | escape }} Feed">
+    <link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}">
+  </head>
+  <body>
+    {% assign author = site.author %}
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="shell site-header__inner">
+        <a class="wordmark" href="{{ '/' | relative_url }}">
+          <span class="wordmark__mark" aria-hidden="true">YR</span>
+          {{ author.name | escape }}
+        </a>
+        <nav class="site-nav" aria-label="Homepage sections">
+          <a href="#about">About</a>
+          <a href="#news">News</a>
+          <a href="#publications">Publications</a>
+          <a href="#academic-service">Service</a>
+          <a href="#honor-and-awards">Awards</a>
+          <a href="#industrial-experience">Experience</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="shell" id="main-content" tabindex="-1">
+      <section class="intro" aria-labelledby="profile-name">
+        <div class="intro__copy">
+          <h1 id="profile-name">{{ author.name | escape }}</h1>
+          <p class="intro__role">Senior System Engineer at Qualcomm</p>
+          <p class="intro__location">{{ author.location | escape }}</p>
+          <div class="profile-links">
+            <a class="profile-links__resume" href="{{ '/files/C.V._Yidong.pdf' | relative_url }}">Resume</a>
+            <a href="mailto:{{ author.email | escape }}">Email</a>
+            <a href="{{ author.googlescholar | escape }}">Google Scholar</a>
+            <a href="https://www.linkedin.com/in/{{ author.linkedin | escape }}">LinkedIn</a>
+          </div>
+        </div>
+        <div class="intro__portrait">
+          <img src="{{ author.avatar | prepend: '/images/' | relative_url }}" alt="Portrait of {{ author.name | escape }}" width="960" height="1250" fetchpriority="high">
+        </div>
+      </section>
+
+      <aside class="award-spotlight" aria-labelledby="award-spotlight-title">
+        <div>
+          <h2 id="award-spotlight-title">2025 Paul Baran Young Scholar Award</h2>
+          <p>One of four recipients worldwide selected by the Marconi Society.</p>
+        </div>
+        <a href="{{ page.marconi_announcement | escape }}">Official announcement</a>
+      </aside>
+
+      {{ content }}
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell site-footer__inner">
+        <div class="site-footer__credit">
+          <p>&copy; {{ site.time | date: '%Y' }} {{ author.name | escape }}.</p>
+          <p>Powered by <a href="https://jekyllrb.com/" rel="nofollow">Jekyll</a> &amp; <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a>, a fork of <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a>.</p>
+          <p><a href="{{ '/sitemap/' | relative_url }}">Sitemap</a></p>
+        </div>
+        <div class="site-footer__map">
+          <script id="clustrmaps" src="https://cdn.clustrmaps.com/map_v2.js?cl=ffffff&amp;w=150&amp;t=n&amp;d=ZCkq05bZ5W9TJLguU2G7tRLb2UefixELw1Ao5pPHLAw&amp;co=2daaad&amp;cmo=3acc3a&amp;cmn=ff5353&amp;ct=ffffff"></script>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,115 @@
+- venue: MobiCom 2025
+  title: 'LoRaSeek: Boosting Denoising Ability in Neural-enhanced LoRa Decoder via Hierarchical Feature Extraction (To appear)'
+  authors: >-
+    Khang Nguyen, **Yidong Ren**, Jialuo Du, Jingkai Lin, Maolin Gan,
+    Shigang Chen, Mi Zhang, Chunyi Peng, Zhichao Cao
+  citation: The 31th Annual International Conference on Mobile Computing and Networking, 2025
+  pdf: /files/MobiCom25.pdf
+
+- venue: MobiSys 2025
+  title: Toward Reliable and Scalable LoRa Networking for Rural IoT.
+  authors: Yidong Ren
+  citation: >-
+    The 23nd ACM International Conference on Mobile Systems, Applications, and Services,
+    2025 **(Rising Star Forum)**
+  pdf: /files/MobiSys25.pdf
+
+- venue: SenSys 2025
+  title: 'Proteus: Enhanced mmWave Leaf Wetness Detection with Cross-Modality Knowledge Transfer.'
+  authors: >-
+    Yimeng Liu, Maolin Gan, Huaili Zeng, **Yidong Ren**, Gen Li,
+    Jingkai Lin, Younsuk Dong, Xiaobo Tan, Zhichao Cao
+  citation: The 23rd ACM Conference on Embedded Networked Sensor Systems, 2025
+  image: proteus.png
+  pdf: https://www.cse.msu.edu/~caozc/papers/sensys25-liu.pdf
+
+- venue: INFOCOM 2025
+  title: 'AeroEcho: Towards Agricultural Low-power Wide-area Backscatter with Aerial Excitation Source.'
+  authors: '**Yidong Ren**, Gen Li, Yimeng Liu, Younsuk Dong, Zhichao Cao'
+  citation: IEEE International Conference on Computer Communications, 2025
+  image: Aeroecho.png
+  pdf: https://cse.msu.edu/~caozc/papers/infocom25-ren.pdf
+
+- venue: MobiCom 2024a
+  title: 'SateRIoT: High-performance Ground-Space Networking for Rural IoT'
+  authors: '**Yidong Ren**, Amalinda Gamage, Li Liu, Mo Li, Shigang Chen, Younsuk Dong, Zhichao Cao'
+  citation: The 30th Annual International Conference on Mobile Computing and Networking, 2024
+  image: SateRIoT.png
+  pdf: https://cse.msu.edu/~caozc/papers/mobicom24-ren-sateriot.pdf
+
+- venue: MobiCom 2024b
+  title: 'Demeter: Reliable Cross-soil LPWAN with Low-cost Signal Polarization Alignment'
+  authors: >-
+    **Yidong Ren**, Wei Sun, Jialuo Du, Huaili Zeng, Younsuk Dong,
+    Mi Zhang, Shigang Chen, Yunhao Liu, Tianxing Li and Zhichao Cao
+  citation: The 30th Annual International Conference on Mobile Computing and Networking, 2024
+  image: demeter.png
+  pdf: https://dl.acm.org/doi/pdf/10.1145/3636534.3649358
+  code: https://github.com/YDRen001/Demeter/tree/main
+
+- venue: MobiCom 2024c
+  title: 'LoRaTrimmer: Optimal Energy Condensation with Chirp Trimming for LoRa Weak Signal Decoding'
+  authors: Jialuo Du, Yunhao Liu, **Yidong Ren**, Li Liu, Zhichao Cao
+  citation: The 30th Annual International Conference on Mobile Computing and Networking, 2024
+  image: LoRaTrimmer.png
+  pdf: https://cse.msu.edu/~caozc/papers/mobicom24-du.pdf
+  code: https://github.com/LoRaTrimmer/LoRaTrimmer
+
+- venue: MobiSys 2024
+  title: 'ChirpTransformer: Versatile LoRa Encoding for Low-power Wide-area IoT'
+  authors: >-
+    **Yidong Ren\***, Chenning Li\*, Shuai Tong, Shakhrul Iman Siam,
+    Mi Zhang, Jiliang Wang, Yunhao Liu, Zhichao Cao
+  citation: The 22nd ACM International Conference on Mobile Systems, Applications, and Services, 2024
+  image: chirptransformer.png
+  pdf: https://dl.acm.org/doi/10.1145/3643832.3661861
+  code: https://github.com/YDRen001/ChirpTransformer
+
+- venue: SenSys 2024
+  title: 'PiezoBuds: Piezo-Aided Secure Earbuds with Practical Speaker Authentication'
+  authors: Gen Li\*, Huaili Zeng\*, Hanqing Guo, **Yidong Ren**, Aiden Dixon, Zhichao Cao, Tianxing Li
+  citation: The 22nd ACM Conference on Embedded Networked Sensor Systems, 2024
+  image: Piezobud.png
+  pdf: https://dl.acm.org/doi/pdf/10.1145/3666025.3699358
+
+- venue: MobiHoc 2023
+  title: 'SRLoRa: Neural-enhanced LoRa Weak Signal Decoding with Multi-gateway Super Resolution'
+  authors: Jialuo Du, **Yidong Ren**, Zhui Zhu, Chenning Li, Zhichao Cao, Qiang Ma and Yunhao Liu
+  citation: >-
+    The 24th International Symposium on Theory, Algorithmic Foundations, and Protocol Design
+    for Mobile Networks and Mobile Computing, 2023
+  image: SRLoRa.png
+  pdf: https://dl.acm.org/doi/pdf/10.1145/3565287.3610254
+
+- venue: ICLR ML4IoT 2023
+  title: 'NELoRa-Bench: A Benchmark for Neural-enhanced LoRa Demodulation'
+  authors: Jialuo Du, **Yidong Ren**, Mi Zhang, Yunhao Liu, and Zhichao Cao
+  citation: >-
+    International Conference on Learning Representations Workshop on Machine Learning for IoT,
+    2023 **(Oral)**
+  image: nelora.png
+  pdf: https://arxiv.org/pdf/2305.01573.pdf
+  code: https://github.com/daibiaoxuwu/NeLoRa_Dataset
+  video: https://iclr.cc/virtual/2023/14753
+
+- venue: INFOCOM 2023
+  title: 'Prism: High-throughput LoRa Backscatter with Non-linear Chirps'
+  authors: '**Yidong Ren**, Puyu Cai, Jinyan Jiang, Jialuo Du, and Zhichao Cao'
+  citation: IEEE International Conference on Computer Communications, 2023
+  image: prism.png
+  pdf: https://ieeexplore.ieee.org/abstract/document/10228960
+
+- venue: ICNP 2022
+  title: Is Lorawan Really Wide? Fine-grained LoRa Link-level Measurement in An Urban Environment
+  authors: '**Yidong Ren\***, Li Liu\*, Chenning Li\*, Zhichao Cao and Shigang Chen'
+  citation: IEEE 30th International Conference on Network Protocols, 2022
+  image: losee.png
+  pdf: https://cse.msu.edu/~caozc/papers/icnp22-ren-liu.pdf
+  code: https://github.com/lilygeek/LoSee_ICNP
+
+- venue: TMC
+  title: Channel Adapted Antenna Augmentation for Improved Wi-Fi Throughput
+  authors: Yanbo Zhang, Weiping Sun, **Yidong Ren**, Sung-ju Lee and Mo Li
+  citation: IEEE Transactions on Mobile Computing, 2022
+  image: winas.png
+  pdf: https://ieeexplore.ieee.org/document/9847071

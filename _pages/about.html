@@ -1,0 +1,157 @@
+---
+layout: homepage
+permalink: /
+title: Yidong Ren
+excerpt: Yidong Ren is a Senior System Engineer at Qualcomm researching wireless communication and networks and the Internet of Things.
+header:
+  image: head.jpg
+marconi_announcement: https://marconisociety.org/press/marconi-society-announces-2025-paul-baran-young-scholars/
+redirect_from:
+  - /about/
+  - /about.html
+---
+
+<section class="home-section about" id="about" aria-labelledby="about-title">
+  <div>
+    <h2 class="section-title" id="about-title">About Me</h2>
+    <p>Welcome, my name is Yidong Ren, currently a Senior System Engineer at Qualcomm. I received my Ph.D. in Computer Science from <a href="http://www.cse.msu.edu/">Michigan State University</a> in 2025 advised by Professor <a href="https://cse.msu.edu/~caozc/">Zhichao Cao</a> and a B.E. in Electronic and Information Engineering from the University of Electronic Science and Technology of China in 2021. I was a research intern advised by <a href="https://home.cse.ust.hk/~lim/">Prof. Mo Li</a> in 2019.</p>
+    <p>My research focuses on <strong>Internet of Things (IoT)</strong> and <strong>Wireless Communication/Networks</strong>, especially on Wireless Local Area Network (WLAN), Low-power Wide-area Networks (LPWAN), ultra-low power communication, and sensing.</p>
+    <p>My email address is <a href="mailto:{{ site.author.email | escape }}">{{ site.author.email | escape }}</a> (cc'ed <a href="mailto:renyidon@msu.edu">renyidon@msu.edu</a>).</p>
+  </div>
+
+  <div class="research">
+    <h3>Research Areas</h3>
+    <dl>
+      <dt>Sustainable Rural IoT</dt>
+      <dd>MobiCom'24a, MobiCom'24b.</dd>
+      <dt>LoRa Encoder Decoder</dt>
+      <dd>MobiCom'25, MobiSys’24, MobiCom'24c, MobiHoc’23, ICLR’23 ML4IoT.</dd>
+      <dt>Battery-less IoT</dt>
+      <dd>INFOCOM'23, INFOCOM'25.</dd>
+      <dt>Mobile Computing and Sensing</dt>
+      <dd>SenSys'25, SenSys’24, TMC’22.</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="home-section" id="news" aria-labelledby="news-title">
+  <h2 class="section-title" id="news-title">News</h2>
+  <ul class="news-list" role="list">
+    <li><time datetime="2026-11">Nov 2026</time><span>Invited as MobiSys’27 Technical Program Committee.</span></li>
+    <li><time datetime="2026-06">Jun 2026</time><span>Serve as IEEE MSN’26 Co-Chair of Track 2: Edge Computing, IoT and Digital Twins.</span></li>
+    <li><time datetime="2025-10">Oct 2025</time><span>Invited as MobiSys’26 Technical Program Committee.</span></li>
+    <li><time datetime="2025-10-30">Oct 2025</time><span>Received the <a href="{{ page.marconi_announcement | escape }}">Paul Baran Young Scholar Award</a> from the Marconi Society as one of four recipients worldwide.</span></li>
+    <li><time datetime="2025-08">Aug 2025</time><span>One paper accepted to <strong>MobiCom’25</strong>. Congratulations to Khang, an undergraduate I was fortunate to mentor!</span></li>
+  </ul>
+  <details class="news-archive">
+    <summary>Earlier news</summary>
+    <ul class="news-list" role="list">
+      <li><time datetime="2025-06">Jun 2025</time><span>Serve as a Distinguished Reviewer at ACM TIOT.</span></li>
+      <li><time datetime="2025-06">Jun 2025</time><span>Completed Ph.D. defense!</span></li>
+      <li><time datetime="2025-05">May 2025</time><span>Awarded MobiSys 2025 Rising Star!</span></li>
+      <li><time datetime="2025-03">Mar 2025</time><span>One paper accepted to <strong>SenSys’25</strong>.</span></li>
+      <li><time datetime="2024-12">Dec 2024</time><span>One paper accepted to <strong>INFOCOM’25</strong>.</span></li>
+      <li><time datetime="2024-11">Nov 2024</time><span>Serve as USENIX Security’25 Artifact Evaluation Committee</span></li>
+      <li><time datetime="2024-11">Nov 2024</time><span>Awarded ACM MobiCom’24 <strong>Distinguished Artifact Reviewer!</strong></span></li>
+      <li><time datetime="2024-10">Oct 2024</time><span>One paper accepted to <strong>SenSys’24</strong>. Awarded ACM MobiCom’24 Travel Grant.</span></li>
+      <li><time datetime="2024-09">Sep 2024</time><span>Finished two deep learning wireless projects for Wi-Fi8 during my internship in <strong>Qualcomm</strong>.</span></li>
+      <li><time datetime="2024-08">Aug 2024</time><span>Two papers accepted to <strong>MobiCom’24</strong>.</span></li>
+    </ul>
+  </details>
+</section>
+
+<section class="home-section" id="publications" aria-labelledby="publications-title">
+  <h2 class="section-title" id="publications-title">Publications</h2>
+  <ol class="publications" role="list">
+    {% for paper in site.data.home_publications %}
+      {% assign pdf_url = paper.pdf %}
+      {% assign pdf_prefix = pdf_url | slice: 0, 1 %}
+      {% if pdf_prefix == '/' %}
+        {% assign pdf_url = pdf_url | relative_url %}
+      {% endif %}
+      <li class="publication">
+        <div class="publication__body">
+          <span class="publication__venue">{{ paper.venue | escape }}</span>
+          <h3 id="paper-{{ forloop.index }}">{{ paper.title | escape }}</h3>
+          <p class="publication__authors">{{ paper.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+          <p class="publication__citation">{{ paper.citation | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+          <div class="publication__links">
+            <a href="{{ pdf_url | escape }}" aria-labelledby="pdf-{{ forloop.index }} paper-{{ forloop.index }}" id="pdf-{{ forloop.index }}">PDF</a>
+            {% if paper.code %}
+              <a href="{{ paper.code | escape }}" aria-labelledby="code-{{ forloop.index }} paper-{{ forloop.index }}" id="code-{{ forloop.index }}">Code</a>
+            {% endif %}
+            {% if paper.video %}
+              <a href="{{ paper.video | escape }}" aria-labelledby="video-{{ forloop.index }} paper-{{ forloop.index }}" id="video-{{ forloop.index }}">Video</a>
+            {% endif %}
+          </div>
+        </div>
+        {% if paper.image %}
+          <img class="publication__figure" src="{{ paper.image | prepend: '/images/title-fig/' | relative_url }}" alt="" width="240" height="138" loading="lazy" decoding="async">
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ol>
+  <p class="publications-note">* denote co-primary authors</p>
+</section>
+
+<section class="home-section" id="academic-service" aria-labelledby="service-title">
+  <h2 class="section-title" id="service-title">Academic Service</h2>
+  <div class="service-groups">
+    <div class="service-group">
+      <h3>Program Committee</h3>
+      <ul>
+        <li>ACM Mobisys Technical Program Committee, 2026</li>
+        <li>CCS Artifact Evaluation, 2025</li>
+        <li>USENIX Security Artifact Evaluation, 2025</li>
+        <li>ACM Mobicom Artifact Evaluation, 2024-2025</li>
+        <li>ACM Mobisys Artifact Evaluation, 2024</li>
+        <li>ACM Sensys Artifact Evaluation, 2024</li>
+        <li>IEEE ICPADS Technical Program Committee, 2024</li>
+      </ul>
+    </div>
+    <div class="service-group">
+      <h3>Distinguished Reviewer Board</h3>
+      <ul>
+        <li>ACM Transactions on Internet of Things</li>
+        <li>ACM Transactions on Sensor Networks</li>
+      </ul>
+    </div>
+    <div class="service-group">
+      <h3>Invited Reviewer</h3>
+      <ul>
+        <li>IEEE/ACM Transactions on Networking (2023-2025)</li>
+        <li>IEEE Transactions on Mobile Computing (2024-2026)</li>
+        <li>ACM Transactions on Sensor Networks (2022-2026)</li>
+        <li>IEEE Transactions on Wireless Communication (2025)</li>
+        <li>IEEE Transactions on Communications (2025)</li>
+        <li>IEEE Internet Computing (2025)</li>
+        <li>MobiQuitous, 2022</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="record">
+  <section class="home-section" id="honor-and-awards" aria-labelledby="awards-title">
+    <h2 class="section-title" id="awards-title">Honor and Awards</h2>
+    <ul class="award-list" role="list">
+      <li><time datetime="2025">2025</time><span><a href="{{ page.marconi_announcement | escape }}">Paul Baran Young Scholar Award</a>, Marconi Society <span class="award-list__note">One of four recipients worldwide</span></span></li>
+      <li><time datetime="2025">2025</time><span>ACM MobiSys Rising Star</span></li>
+      <li><time datetime="2025">2025</time><span>Michigan State University Dissertation Completion Fellowship</span></li>
+      <li><time datetime="2024">2024</time><span>ACM MobiCom Distinguished Artifact Reviewer</span></li>
+      <li><time datetime="2024">2024</time><span>ACM MobiCom Travel Grant</span></li>
+      <li><time datetime="2024">2024</time><span>ACM MobiSys Travel Grant</span></li>
+      <li><time datetime="2023">2023</time><span>ACM MobiHoc Travel Grant</span></li>
+      <li><time datetime="2022">2022</time><span>IEEE ICNP Travel Grant</span></li>
+    </ul>
+  </section>
+
+  <section class="home-section" id="industrial-experience" aria-labelledby="experience-title">
+    <h2 class="section-title" id="experience-title">Industrial Experience</h2>
+    <div class="experience">
+      <h3>Qualcomm</h3>
+      <p>Wi-Fi System Team Intern</p>
+      <p class="experience__date"><time datetime="2024-06">Jun 2024</time> – <time datetime="2024-09">Sep 2024</time></p>
+    </div>
+  </section>
+</div>
